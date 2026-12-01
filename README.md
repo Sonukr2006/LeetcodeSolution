@@ -89,6 +89,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0767-reorganize-string](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0767-reorganize-string) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 ## Tree
@@ -222,6 +223,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0786-k-th-smallest-prime-fraction](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1834-single-threaded-cpu](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1834-single-threaded-cpu) |
 | [2285-maximum-total-importance-of-roads](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2285-maximum-total-importance-of-roads) |
@@ -290,6 +292,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0451-sort-characters-by-frequency](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0451-sort-characters-by-frequency) |
 | [0606-construct-string-from-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0606-construct-string-from-binary-tree) |
 | [0767-reorganize-string](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0767-reorganize-string) |
+| [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -334,6 +337,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0931-minimum-falling-path-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0931-minimum-falling-path-sum) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1046-last-stone-weight) |
+| [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1463-cherry-pickup-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1463-cherry-pickup-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1480-running-sum-of-1d-array) |
@@ -467,6 +471,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0746-min-cost-climbing-stairs](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0931-minimum-falling-path-sum) |
 | [1025-divisor-game](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1025-divisor-game) |
+| [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [1137-n-th-tribonacci-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1137-n-th-tribonacci-number) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1463-cherry-pickup-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1463-cherry-pickup-ii) |
@@ -533,6 +538,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0295-find-median-from-data-stream](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0295-find-median-from-data-stream) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0786-k-th-smallest-prime-fraction) |
+| [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 ## Matrix
 |  |
