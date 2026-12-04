@@ -332,6 +332,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0621-task-scheduler](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0646-maximum-length-of-pair-chain) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0746-min-cost-climbing-stairs) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0857-minimum-cost-to-hire-k-workers) |
@@ -406,6 +407,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0113-path-sum-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Linked List
 |  |
 | ------- |
@@ -433,6 +435,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0222-count-complete-tree-nodes) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -472,6 +475,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0337-house-robber-iii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0337-house-robber-iii) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0646-maximum-length-of-pair-chain) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0931-minimum-falling-path-sum) |
 | [1025-divisor-game](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1025-divisor-game) |
@@ -677,6 +681,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0070-climbing-stairs) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1137-n-th-tribonacci-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
 |  |
@@ -719,4 +724,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0300-longest-increasing-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0646-maximum-length-of-pair-chain) |
+## Bitmask
+|  |
+| ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
 <!---LeetCode Topics End-->
