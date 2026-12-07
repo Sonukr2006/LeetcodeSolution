@@ -341,6 +341,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
+| [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1463-cherry-pickup-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1463-cherry-pickup-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1480-running-sum-of-1d-array) |
@@ -480,6 +481,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0931-minimum-falling-path-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0931-minimum-falling-path-sum) |
 | [1025-divisor-game](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1025-divisor-game) |
 | [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
+| [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1137-n-th-tribonacci-number) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1463-cherry-pickup-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1463-cherry-pickup-ii) |
@@ -715,10 +717,12 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
