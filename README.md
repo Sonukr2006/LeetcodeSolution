@@ -196,6 +196,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0199-binary-tree-right-side-view](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0226-invert-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0404-sum-of-left-leaves) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0449-serialize-and-deserialize-bst) |
@@ -323,6 +324,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0215-kth-largest-element-in-an-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0300-longest-increasing-subsequence](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0300-longest-increasing-subsequence) |
 | [0307-range-sum-query-mutable](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0307-range-sum-query-mutable) |
+| [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
 | [0327-count-of-range-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0327-count-of-range-sum) |
 | [0347-top-k-frequent-elements](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -475,6 +477,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0152-maximum-product-subarray](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0337-house-robber-iii) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0646-maximum-length-of-pair-chain) |
@@ -718,6 +721,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -734,4 +738,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
