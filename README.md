@@ -328,6 +328,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0327-count-of-range-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0327-count-of-range-sum) |
 | [0347-top-k-frequent-elements](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0416-partition-equal-subset-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0416-partition-equal-subset-sum) |
 | [0427-construct-quad-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0427-construct-quad-tree) |
 | [0493-reverse-pairs](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
@@ -479,6 +480,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0300-longest-increasing-subsequence](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0337-house-robber-iii) |
+| [0416-partition-equal-subset-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0646-maximum-length-of-pair-chain) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0698-partition-to-k-equal-sum-subsets) |
@@ -722,11 +724,13 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 ## Longest Increasing Subsequence
