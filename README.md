@@ -294,6 +294,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0606-construct-string-from-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0606-construct-string-from-binary-tree) |
 | [0767-reorganize-string](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0767-reorganize-string) |
 | [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
+| [1143-longest-common-subsequence](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1143-longest-common-subsequence) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -490,6 +491,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1143-longest-common-subsequence) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1289-minimum-falling-path-sum-ii) |
 | [1463-cherry-pickup-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1463-cherry-pickup-ii) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1911-maximum-alternating-subsequence-sum) |
@@ -746,4 +748,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0322-coin-change) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
