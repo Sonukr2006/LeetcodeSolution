@@ -354,6 +354,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1834-single-threaded-cpu](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1834-single-threaded-cpu) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1911-maximum-alternating-subsequence-sum) |
+| [1929-concatenation-of-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1929-concatenation-of-array) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2179-count-good-triplets-in-an-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -663,6 +664,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0059-spiral-matrix-ii) |
 | [0885-spiral-matrix-iii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0885-spiral-matrix-iii) |
+| [1929-concatenation-of-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1929-concatenation-of-array) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3477-fruits-into-baskets-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3477-fruits-into-baskets-ii) |
 ## Greedy
