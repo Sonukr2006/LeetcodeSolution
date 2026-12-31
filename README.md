@@ -90,6 +90,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
 ## Tree
@@ -225,6 +226,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1834-single-threaded-cpu](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1834-single-threaded-cpu) |
 | [2285-maximum-total-importance-of-roads](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/2285-maximum-total-importance-of-roads) |
@@ -349,6 +351,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1048-longest-string-chain](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1049-last-stone-weight-ii) |
 | [1289-minimum-falling-path-sum-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1289-minimum-falling-path-sum-ii) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1463-cherry-pickup-ii](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1463-cherry-pickup-ii) |
 | [1470-shuffle-the-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1480-running-sum-of-1d-array) |
@@ -767,4 +770,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sonukr2006/LeetcodeSolution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
